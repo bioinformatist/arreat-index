@@ -17,3 +17,24 @@
   transaction: no posting or editing listings, placing orders, purchasing,
   bargaining, contacting sellers, payment, inventory reservation, or other
   provider-account mutation.
+
+## Baal-run research
+
+- Treat read-only runtime observation of the Throne of Destruction as the main
+  research path for detecting the end of the five waves. Do not defer it or
+  substitute logs or image recognition solely to avoid maintenance after D2R
+  updates. The target ends after wave five; fighting Baal is out of scope.
+- Review upstream community implementations before repeating experiments.
+  Record the source, revision, game edition, and what the evidence actually
+  supports. Reuse relevant ideas and license-compatible code where applicable;
+  old clients and other regions are leads, not proof for the current CN build.
+- Validate offline with a known game build. Distinguish a preloaded portal
+  object from one that has opened. Include pre-open, opening, confirmed-open,
+  and next-run reset observations, plus a negative control such as a town
+  portal or temporarily unloaded room. A missing object or an unverified build
+  means unknown, not wave completion. Keep version-specific observations and
+  regression fixtures separate from game-independent logic.
+- Keep state observation separate from input. Read-only observation does not
+  make automated joining, portal entry, or leaving read-only. Do not bypass
+  anti-cheat, inject code, or write to game memory. Do not validate behavior by
+  automating online ladder play.
